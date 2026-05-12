@@ -47,6 +47,7 @@ AI agents went from research demos to production tools. This list separates the 
 | **MCP (Model Context Protocol)** | Standard for AI ↔ tool communication | modelcontextprotocol.io |
 | **Claude Desktop** | Desktop app with MCP support | claude.ai |
 | **Apify MCP Actors** | 859+ MCP-compatible scrapers | apify.com/store |
+| **Haunt API MCP Server** | Structured extraction from known URLs into JSON | [GitHub](https://github.com/Darko893/mcp-server) |
 | **Composio** | 150+ tool integrations for agents | composio.dev |
 | **Toolhouse** | Managed tool infrastructure | toolhouse.ai |
 
