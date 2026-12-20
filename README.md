@@ -82,6 +82,7 @@ AI agents went from research demos to production tools. This list separates the 
 | **Humanloop** | Prompt management |
 | **Helicone** | LLM proxy, caching, logging |
 | **Portkey** | AI gateway, reliability |
+| **[ai-panel](https://github.com/ai-dashboad/ai-panel)** | MIT-licensed self-hosted AI API gateway and token relay in Go and React |
 
 ## Key Concepts
 
